@@ -5,7 +5,7 @@ objects = loader.o kernel.o
 
 0: %.cpp
 	g++ $(GPPARAMS) -o $@ -c $<
-	
+
 0: %.s
 	as $(ASPARAMS) -o $@ -c $<
 
